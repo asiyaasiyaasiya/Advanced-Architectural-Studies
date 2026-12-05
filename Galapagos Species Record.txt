@@ -1,0 +1,118 @@
+Design optimization : Galapagos Record (Final Report)
+
+Galapagos Species Record
+------------------------
+Created on: Thursday, 03 December 2026  (12:37:02)
+
+
+Generation 1
+{
+  Bio-Diversity: 0.870
+  Genome[0], Fitness=536.42, Genes [65%]
+  Genome[1], Fitness=536.96, Genes [63%]
+  Genome[2], Fitness=537.18, Genes [65%]
+  Genome[3], Fitness=539.66, Genes [67%]
+  Genome[4], Fitness=550.24, Genes [70%]
+  Genome[5], Fitness=571.85, Genes [0%]
+  Genome[6], Fitness=585.51, Genes [48%]
+  Genome[7], Fitness=600.95, Genes [83%]
+  Genome[8], Fitness=608.30, Genes [87%]
+  Genome[9], Fitness=608.69, Genes [37%]
+}
+
+Generation 2
+{
+  Bio-Diversity: 0.327
+  Genome[0], Fitness=536.26, Genes [64%]
+  {
+    Record: Point Mutation at index 0: 0.8704 -> 0.8671
+  }
+  Genome[1], Fitness=536.42, Genes [65%]
+  {
+    Record: Point Mutation at index 0: 0.7521 -> 0.7479
+  }
+  Genome[2], Fitness=536.50, Genes [64%]
+  {
+    Record: Point Mutation at index 0: 0.507 -> 0.5017
+    Record: Point Mutation at index 0: 0.5014 -> 0.5405
+  }
+  Genome[3], Fitness=544.19, Genes [68%]
+  Genome[4], Fitness=544.91, Genes [69%]
+  Genome[5], Fitness=545.38, Genes [69%]
+  {
+    Record: Point Mutation at index 0: 0.6958 -> 0.6927
+  }
+  Genome[6], Fitness=546.22, Genes [70%]
+  {
+    Record: Point Mutation at index 0: 0.6845 -> 0.6868
+  }
+  Genome[7], Fitness=558.69, Genes [54%]
+  {
+    Record: Point Mutation at index 0: 0.6451 -> 0.6408
+  }
+  Genome[8], Fitness=568.77, Genes [75%]
+  {
+    Record: Genome carried over from previous generation.
+  }
+  Genome[9], Fitness=607.42, Genes [86%]
+}
+
+Generation 3
+{
+  Bio-Diversity: 0.113
+  Genome[0], Fitness=536.26, Genes [64%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[1], Fitness=536.77, Genes [65%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[2], Fitness=536.81, Genes [64%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[3], Fitness=537.09, Genes [65%]
+  {
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[4], Fitness=539.29, Genes [59%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[5], Fitness=543.56, Genes [68%]
+  {
+    Record: Point Mutation at index 0: 0.5944 -> 0.5966
+  }
+  Genome[6], Fitness=544.58, Genes [69%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[7], Fitness=547.34, Genes [70%]
+  {
+    Record: Point Mutation at index 0: 0.6394 -> 0.637
+  }
+  Genome[8], Fitness=548.70, Genes [70%]
+  {
+    Record: Genome was mutated to avoid collision
+    Record: Genome was mutated to avoid collision
+  }
+  Genome[9], Fitness=552.06, Genes [71%]
+  {
+    Record: Genome carried over from previous generation.
+  }
